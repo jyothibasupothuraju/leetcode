@@ -1,7 +1,13 @@
 LeetCode Solutions
+
+
 A structured collection of my accepted LeetCode solutions, documenting my ongoing work in data structures, algorithms and problem solving.
+
+
 Repository Structure
+
 Each problem has a dedicated directory:
+
 0001-two-sum/
 ├── README.md          # Problem statement
 └── 0001-two-sum.<ext> # Solution
@@ -13,6 +19,7 @@ Prepare for technical interviews
 
 
 Author
+
 Jyothi Basu
 B.Tech, Computer Science and Engineering (AI & ML)
 Vignan Institute of Technology and Science
