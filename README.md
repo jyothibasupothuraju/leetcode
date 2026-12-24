@@ -1,2 +1,18 @@
-# leetcode
-Collection of LeetCode questions to ace the coding interview! - Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
+LeetCode Solutions
+A structured collection of my accepted LeetCode solutions, documenting my ongoing work in data structures, algorithms and problem solving.
+Repository Structure
+Each problem has a dedicated directory:
+0001-two-sum/
+├── README.md          # Problem statement
+└── 0001-two-sum.<ext> # Solution
+Objectives
+Strengthen core data structures and algorithms
+Write clear, efficient and maintainable code
+Analyse time and space complexity
+Prepare for technical interviews
+
+
+Author
+Jyothi Basu
+B.Tech, Computer Science and Engineering (AI & ML)
+Vignan Institute of Technology and Science
