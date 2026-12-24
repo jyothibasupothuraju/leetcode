@@ -23,3 +23,19 @@ Author
 Jyothi Basu
 B.Tech, Computer Science and Engineering (AI & ML)
 Vignan Institute of Technology and Science
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0012-integer-to-roman](https://github.com/jyothibasupothuraju/leetcode/tree/main/0012-integer-to-roman/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0012-integer-to-roman](https://github.com/jyothibasupothuraju/leetcode/tree/main/0012-integer-to-roman/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0012-integer-to-roman](https://github.com/jyothibasupothuraju/leetcode/tree/main/0012-integer-to-roman/) | Medium |
+<!---LeetCode Topics End-->
