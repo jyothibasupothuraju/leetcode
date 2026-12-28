@@ -45,8 +45,17 @@ Vignan Institute of Technology and Science
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0724-find-pivot-index](https://github.com/jyothibasupothuraju/leetcode/tree/main/0724-find-pivot-index/) | Easy |
+| [0905-sort-array-by-parity](https://github.com/jyothibasupothuraju/leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0724-find-pivot-index](https://github.com/jyothibasupothuraju/leetcode/tree/main/0724-find-pivot-index/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0905-sort-array-by-parity](https://github.com/jyothibasupothuraju/leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0905-sort-array-by-parity](https://github.com/jyothibasupothuraju/leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 <!---LeetCode Topics End-->
