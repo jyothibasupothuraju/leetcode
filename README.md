@@ -41,4 +41,12 @@ Vignan Institute of Technology and Science
 | ------- | ------- |
 | [0012-integer-to-roman](https://github.com/jyothibasupothuraju/leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/jyothibasupothuraju/leetcode/tree/main/0013-roman-to-integer/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0724-find-pivot-index](https://github.com/jyothibasupothuraju/leetcode/tree/main/0724-find-pivot-index/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0724-find-pivot-index](https://github.com/jyothibasupothuraju/leetcode/tree/main/0724-find-pivot-index/) | Easy |
 <!---LeetCode Topics End-->
