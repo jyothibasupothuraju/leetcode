@@ -36,6 +36,7 @@ Vignan Institute of Technology and Science
 | ------- | ------- |
 | [0012-integer-to-roman](https://github.com/jyothibasupothuraju/leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/jyothibasupothuraju/leetcode/tree/main/0013-roman-to-integer/) | Easy |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/jyothibasupothuraju/leetcode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -44,6 +45,7 @@ Vignan Institute of Technology and Science
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/jyothibasupothuraju/leetcode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0724-find-pivot-index](https://github.com/jyothibasupothuraju/leetcode/tree/main/0724-find-pivot-index/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/jyothibasupothuraju/leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 ## Prefix Sum
