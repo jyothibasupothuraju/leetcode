@@ -24,3 +24,23 @@ Jyothi Basu
 B.Tech, Computer Science and Engineering (AI & ML)
 Vignan Institute of Technology and Science
 
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0397-integer-replacement](https://github.com/jyothibasupothuraju/leetcode/tree/main/0397-integer-replacement/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0397-integer-replacement](https://github.com/jyothibasupothuraju/leetcode/tree/main/0397-integer-replacement/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0397-integer-replacement](https://github.com/jyothibasupothuraju/leetcode/tree/main/0397-integer-replacement/) | Medium |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0397-integer-replacement](https://github.com/jyothibasupothuraju/leetcode/tree/main/0397-integer-replacement/) | Medium |
+<!---LeetCode Topics End-->
