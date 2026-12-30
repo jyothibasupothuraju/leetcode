@@ -35,6 +35,7 @@ Vignan Institute of Technology and Science
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0397-integer-replacement](https://github.com/jyothibasupothuraju/leetcode/tree/main/0397-integer-replacement/) | Medium |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/jyothibasupothuraju/leetcode/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -43,4 +44,12 @@ Vignan Institute of Technology and Science
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0397-integer-replacement](https://github.com/jyothibasupothuraju/leetcode/tree/main/0397-integer-replacement/) | Medium |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/jyothibasupothuraju/leetcode/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/jyothibasupothuraju/leetcode/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 <!---LeetCode Topics End-->
