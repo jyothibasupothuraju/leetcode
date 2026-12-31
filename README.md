@@ -52,4 +52,12 @@ Vignan Institute of Technology and Science
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/jyothibasupothuraju/leetcode/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/jyothibasupothuraju/leetcode/tree/main/0278-first-bad-version/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/jyothibasupothuraju/leetcode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
