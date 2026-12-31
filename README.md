@@ -60,4 +60,8 @@ Vignan Institute of Technology and Science
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/jyothibasupothuraju/leetcode/tree/main/0278-first-bad-version/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/jyothibasupothuraju/leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
