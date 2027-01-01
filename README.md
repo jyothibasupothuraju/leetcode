@@ -48,10 +48,12 @@ Vignan Institute of Technology and Science
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/jyothibasupothuraju/leetcode/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/jyothibasupothuraju/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/jyothibasupothuraju/leetcode/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/jyothibasupothuraju/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -64,4 +66,12 @@ Vignan Institute of Technology and Science
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/jyothibasupothuraju/leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/jyothibasupothuraju/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/jyothibasupothuraju/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 <!---LeetCode Topics End-->
