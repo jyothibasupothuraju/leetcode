@@ -69,9 +69,14 @@ Vignan Institute of Technology and Science
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/jyothibasupothuraju/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/jyothibasupothuraju/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/jyothibasupothuraju/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/jyothibasupothuraju/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 <!---LeetCode Topics End-->
